@@ -28,16 +28,17 @@ Prior to joining Visa, I obtained my Ph.D. in Computer Science at University of 
 ## News
 
 <ul class="news-list" style="list-style: none; padding-left: 0; margin: 0;">
+<li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[12/2026]</span> Release a <a href="https://arxiv.org/pdf/2612.06555">survey</a> on foundation models for payment intelligence.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[11/2026]</span> Release the <a href="https://arxiv.org/pdf/2611.22308">VRLLM</a> technical report on turning a 1B LLM into a powerful tabular classifier [<a href="https://ytongdou.com/vrllm/">Website</a>].</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[11/2026]</span> One agentic anomaly detection paper <a href="https://arxiv.org/pdf/2611.08094">PersonaAgent</a> is accepted by KDD 2027.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[09/2026]</span> One LLM-based feature engineering <a href="https://aclanthology.org/2026.findings-aacl.233.pdf">paper</a> is accepted by IJCNLP-AACL 2026 Findings.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[05/2026]</span> The conference version of <a href="https://openreview.net/pdf?id=oSk9tP5Mgs">TransactionGPT</a> is accepted by KDD 2026.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[05/2026]</span> Serving as a PC member for <a href="https://sites.google.com/view/kdd-fraud-abuse-2026/home">Workshop on AI for Fraud and Abuse at KDD 2026</a>.</li>
-<li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[04/2026]</span> One KV-cache compression paper <a href="https://openreview.net/pdf?id=oSk9tP5Mgs">FAFO</a> is accepted by ICML 2026.</li>
 </ul>
 
 <div id="news-older" class="scrollable-section" style="display: none;">
 <ul class="news-list" style="list-style: none; padding-left: 0; margin: 0;">
+<li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[04/2026]</span> One KV-cache compression paper <a href="https://openreview.net/pdf?id=oSk9tP5Mgs">FAFO</a> is accepted by ICML 2026.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[04/2026]</span> One efficient LLM paper <a href="https://arxiv.org/pdf/2507.05633">SARA</a> is accepted by ACL 2026.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[01/2026]</span> One LLM safety paper <a href="https://arxiv.org/pdf/2506.15751">Sysformer</a> is accepted by ICLR 2026.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[01/2026]</span> Serving as a PC member for <a href="https://sites.google.com/view/iclr2026finai/home">Advances in Financial AI Workshop at ICLR 2026</a>.</li>
@@ -167,6 +168,12 @@ Prior to joining Visa, I obtained my Ph.D. in Computer Science at University of 
 
 <ul style="list-style: none; padding-left: 0;">
 <li class="pub-entry">
+<b class="paper-title">Foundation Modeling for Payment Intelligence</b> <span class="venue-badge">Survey 12/2026</span><br/>
+Yuehan Qin, <span class="me">Yingtong Dou</span>, Chenxiao Yu, Jiate Li et al.<br/>
+[<a href="https://arxiv.org/pdf/2612.06555">Paper</a>][<a href="https://github.com/Visa-Payment-Foundation-Modeling/visa-payment-fm">Website</a>]
+</li>
+
+<li class="pub-entry">
 <b class="paper-title">VRLLM: Turning LLMs into Powerful Tabular Classifiers</b> <span class="venue-badge">Tech Report 11/2026</span><br/>
 <span class="me">Yingtong Dou</span>*, Shubham Jain* et al.<br/>
 [<a href="https://arxiv.org/pdf/2611.22308">Paper</a>][<a href="https://ytongdou.com/vrllm/">Website</a>]
@@ -188,12 +195,6 @@ Mingzhi Hu, Menghai Pan, Yuzhong Chen, Junpeng Wang, <span class="me">Yingtong D
 <b class="paper-title">TransactionGPT</b> <span class="venue-badge">KDD 2026</span><br/>
 <span class="me">Yingtong Dou</span>, Yuzhong Chen et al.<br/>
 [<a href="https://arxiv.org/pdf/2511.08939.pdf">Full Technical Report</a>][<a href="https://dl.acm.org/doi/10.1145/3770855.3818496">Conference Version</a>][<a href="https://ytongdou.com/files/TransactionGPT.pdf">Slides</a>][<a href="https://ytongdou.com/_pages/transactiongpt">Website</a>]
-</li>
-
-<li class="pub-entry">
-<b class="paper-title">FAFO: Lossy KV Cache Compression for Lossless Inference Acceleration via Draftless Fumble Decoding</b> <span class="venue-badge">ICML 2026</span><br/>
-Hoang Anh Duy Le, Shaochen Zhong, Yifan Lu, <span class="me">Yingtong Dou</span> et al.<br/>
-[<a href="https://openreview.net/pdf?id=oSk9tP5Mgs">Paper</a>][<a href="https://github.com/Escanord/FAFO">Code</a>]
 </li>
 </ul>
 
