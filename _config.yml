@@ -75,7 +75,7 @@ social:
 analytics:
   provider               :  "goatcounter" # false (default), "goatcounter", "custom"
   goatcounter:
-    code                 :  # site code, e.g. "mysite" for mysite.goatcounter.com
+    code                 :  "ytongdou" # ytongdou.goatcounter.com
 
 
 # Site Author
