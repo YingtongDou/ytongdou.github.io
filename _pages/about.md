@@ -32,7 +32,7 @@ Prior to joining Visa, I obtained my Ph.D. in Computer Science at University of 
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[11/2026]</span> Release the <a href="https://arxiv.org/pdf/2611.22308">VRLLM</a> technical report on turning a 1B LLM into a powerful tabular classifier [<a href="https://ytongdou.com/vrllm/">Website</a>].</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[11/2026]</span> One agentic anomaly detection paper <a href="https://arxiv.org/pdf/2611.08094">PersonaAgent</a> is accepted by KDD 2027.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[09/2026]</span> One LLM-based feature engineering <a href="https://aclanthology.org/2026.findings-aacl.233.pdf">paper</a> is accepted by IJCNLP-AACL 2026 Findings.</li>
-<li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[05/2026]</span> The conference version of <a href="https://arxiv.org/abs/2511.08939">TransactionGPT</a> is accepted by KDD 2026.</li>
+<li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[05/2026]</span> The conference version of <a href="https://dl.acm.org/doi/10.1145/3770855.3818496">TransactionGPT</a> is accepted by KDD 2026.</li>
 <li><span class="news-date" style="color: #7a8288; margin-right: 0.4em;">[05/2026]</span> Serving as a PC member for <a href="https://sites.google.com/view/kdd-fraud-abuse-2026/home">Workshop on AI for Fraud and Abuse at KDD 2026</a>.</li>
 </ul>
 
