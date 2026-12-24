@@ -138,10 +138,13 @@ exclude:
   - gulpfile.js
   - LICENSE
   - log
+  - markdown_generator
   - node_modules
   - package.json
   - Rakefile
   - README
+  - talkmap.ipynb
+  - talkmap.py
   - tmp
 keep_files:
   - .git
